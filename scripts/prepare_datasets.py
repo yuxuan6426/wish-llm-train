@@ -73,9 +73,19 @@ def ensure_classical_modern() -> tuple[Path, str]:
         return target, meta_file.read_text(encoding="utf-8").strip()
 
     target.mkdir(parents=True, exist_ok=True)
-    ref = fetch_json("https://api.github.com/repos/NiuTrans/Classical-Modern/commits/main")
-    commit = ref["sha"]
-    tree = fetch_json(f"https://api.github.com/repos/NiuTrans/Classical-Modern/git/trees/{commit}?recursive=1")
+    repos = ["NiuTrans/Classical-Modern", "yuxuan6426/Classical-Modern"]
+    commit, chosen_repo, tree = None, None, None
+    for repo in repos:
+        try:
+            ref = fetch_json(f"https://api.github.com/repos/{repo}/commits/main")
+            commit = ref["sha"]
+            tree = fetch_json(f"https://api.github.com/repos/{repo}/git/trees/{commit}?recursive=1")
+            chosen_repo = repo
+            break
+        except Exception:
+            continue
+    if not chosen_repo or not commit or not tree:
+        raise RuntimeError("Failed to reach Classical-Modern upstream and yuxuan6426 fork")
     prefix = "双语数据/世说新语/"
     wanted = [
         item["path"]
@@ -94,7 +104,7 @@ def ensure_classical_modern() -> tuple[Path, str]:
             return
         dest.parent.mkdir(parents=True, exist_ok=True)
         quoted = urllib.parse.quote(rel_path, safe="/")
-        url = f"https://raw.githubusercontent.com/NiuTrans/Classical-Modern/{commit}/{quoted}"
+        url = f"https://raw.githubusercontent.com/{chosen_repo}/{commit}/{quoted}"
         dest.write_bytes(fetch_bytes(url))
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
@@ -112,10 +122,19 @@ def ensure_better_ruozhiba() -> tuple[Path, str]:
         return json_path, meta_file.read_text(encoding="utf-8").strip()
 
     target.mkdir(parents=True, exist_ok=True)
-    ref = fetch_json("https://api.github.com/repos/FunnySaltyFish/Better-Ruozhiba/commits/main")
-    commit = ref["sha"]
-    url = f"https://raw.githubusercontent.com/FunnySaltyFish/Better-Ruozhiba/{commit}/ruozhiba_qa.json"
-    json_path.write_bytes(fetch_bytes(url))
+    commit, raw_bytes = None, None
+    for repo in ("FunnySaltyFish/Better-Ruozhiba", "yuxuan6426/Better-Ruozhiba"):
+        try:
+            ref = fetch_json(f"https://api.github.com/repos/{repo}/commits/main")
+            commit = ref["sha"]
+            url = f"https://raw.githubusercontent.com/{repo}/{commit}/ruozhiba_qa.json"
+            raw_bytes = fetch_bytes(url)
+            break
+        except Exception:
+            continue
+    if not commit or raw_bytes is None:
+        raise RuntimeError("Failed to reach Better-Ruozhiba upstream and yuxuan6426 fork")
+    json_path.write_bytes(raw_bytes)
     meta_file.write_text(commit + "\n", encoding="utf-8")
     return json_path, commit
 

@@ -2,6 +2,9 @@
 data/
 stage/
 runs/
+release_staging/
+skills_export/
+ms_model_export/
 *.pt
 *.pth
 *.safetensors

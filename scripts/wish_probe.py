@@ -11,8 +11,16 @@ import subprocess
 import sys
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
 PYTHON = os.environ.get("WISH_PYTHON", sys.executable)
-ASC_ROOT = Path(os.environ.get("ASC_SUITES_ROOT", "D:/ASC/suites"))
+
+
+def resolve_skill_script(skill_name: str, filename: str) -> Path:
+    in_repo = ROOT / "skills" / skill_name / filename
+    if in_repo.exists():
+        return in_repo
+    asc_root = Path(os.environ.get("ASC_SUITES_ROOT", "D:/ASC/suites"))
+    return asc_root / skill_name / "domain" / filename
 
 
 def run_probe(cmd: list[str], timeout: int = 30) -> tuple[bool, str]:
@@ -36,7 +44,7 @@ def run_probe(cmd: list[str], timeout: int = 30) -> tuple[bool, str]:
 
 
 def probe_modelscope() -> dict:
-    script = ASC_ROOT / "modelscope-compute" / "domain" / "studio.py"
+    script = resolve_skill_script("modelscope-compute", "studio.py")
     if not script.exists():
         return {"available": False, "reason": "suite_not_found"}
     ok, out = run_probe([PYTHON, "-B", "-X", "utf8", "-u", str(script), "check"])
@@ -56,7 +64,7 @@ def probe_modelscope() -> dict:
 
 
 def probe_inkstone() -> dict:
-    script = ASC_ROOT / "inkstone-compute" / "domain" / "ink.py"
+    script = resolve_skill_script("inkstone-compute", "ink.py")
     if not script.exists():
         return {"available": False, "reason": "suite_not_found"}
     ok_i, info = run_probe([PYTHON, "-B", "-X", "utf8", "-u", str(script), "info"])
@@ -75,7 +83,7 @@ def probe_inkstone() -> dict:
 
 
 def probe_moark() -> dict:
-    script = ASC_ROOT / "moark-compute" / "domain" / "moark.py"
+    script = resolve_skill_script("moark-compute", "moark.py")
     if not script.exists():
         return {"available": False, "reason": "suite_not_found"}
     ok_s, specs_raw = run_probe([PYTHON, "-B", "-X", "utf8", "-u", str(script), "specs"])
@@ -112,8 +120,8 @@ def main() -> None:
         "moark": probe_moark(),
         "recommended_ladder": [
             "Tier 1 (0 CNY): ModelScope free CPU Studio -> deterministic pure-Python char LM",
-            "Tier 2 (Compute Points): InkStone batch job -> PyTorch ~1M MiniGPT from-scratch pretraining",
-            "Tier 3 (Metax Voucher): Moark Metax C550 16GB (ms-swift image) -> isolated Qwen2.5 LoRA SFT + blind eval",
+            "Tier 2 (Compute Points): InkStone batch job -> PyTorch 135K MiniGPT from-scratch pretraining",
+            "Tier 3 (Metax Voucher): Moark Metax C550 16GB (maca-pytorch) -> isolated Qwen2.5 LoRA SFT + blind eval",
         ],
     }
     text = json.dumps(report, ensure_ascii=False, indent=2)

@@ -23,8 +23,15 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data" / "processed"
 STAGE_ROOT = ROOT / "stage"
 RUNS_ROOT = ROOT / "runs"
-ASC_ROOT = Path(os.environ.get("ASC_SUITES_ROOT", "D:/ASC/suites"))
 PYTHON = os.environ.get("WISH_PYTHON", sys.executable)
+
+
+def resolve_skill_script(skill_name: str, filename: str) -> Path:
+    in_repo = ROOT / "skills" / skill_name / filename
+    if in_repo.exists():
+        return in_repo
+    asc_root = Path(os.environ.get("ASC_SUITES_ROOT", "D:/ASC/suites"))
+    return asc_root / skill_name / "domain" / filename
 
 MOARK_DEFAULT_IMAGE = (
     "easzlab.io.local:5000/metax/ms-swift:"
@@ -79,7 +86,7 @@ def run_modelscope(wish: dict) -> dict:
 
     script_src = ROOT / "runners" / "modelscope_char_lm.py"
     data_src = DATA_DIR / corpus / "ms_cpu_payload.json"
-    studio_cli = ASC_ROOT / "modelscope-compute" / "domain" / "studio.py"
+    studio_cli = resolve_skill_script("modelscope-compute", "studio.py")
 
     # 1. Local deterministic verification first
     local_report_path = STAGE_ROOT / f"{run_id}-local-report.json"
@@ -184,7 +191,7 @@ def run_inkstone(wish: dict) -> dict:
     }
     (stage_dir / "job_config.json").write_text(json.dumps(job_cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    ink_cli = ASC_ROOT / "inkstone-compute" / "domain" / "ink.py"
+    ink_cli = resolve_skill_script("inkstone-compute", "ink.py")
     t0 = time.time()
     run_cmd([PYTHON, "-B", "-X", "utf8", "-u", str(ink_cli), "put", str(stage_dir)])
 
@@ -274,7 +281,7 @@ def run_moark(wish: dict) -> dict:
     if out_dir.exists():
         raise FileExistsError(f"Output directory already exists: {out_dir}")
 
-    moark_cli = ASC_ROOT / "moark-compute" / "domain" / "moark.py"
+    moark_cli = resolve_skill_script("moark-compute", "moark.py")
 
     # Pre-check zero active containers to ensure strict isolation
     _, list_before, _ = run_capture([PYTHON, "-B", "-X", "utf8", "-u", str(moark_cli), "list"])

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" width="680" height="480" role="img" aria-label="书生端砚 135K 中文 MiniGPT 从零预训练损失曲线">
+  <rect x="0" y="0" width="680" height="480" fill="#FFFFFF"/>
+  <text x="366.0" y="26.0" font-size="15.0" fill="#000000" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">2×2 </tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">独立</tspan><tspan font-family="'Times New Roman', Times, serif"> LoRA </tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">微调前后</tspan><tspan font-family="'Times New Roman', Times, serif"> 15 </tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">题盲测字级</tspan><tspan font-family="'Times New Roman', Times, serif"> F1 </tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">对比</tspan></text>
+  <line x1="84.0" y1="336.6" x2="648.0" y2="336.6" stroke="#E2E6EA" stroke-width="0.9"/>
+  <line x1="84.0" y1="265.3" x2="648.0" y2="265.3" stroke="#E2E6EA" stroke-width="0.9"/>
+  <line x1="84.0" y1="193.9" x2="648.0" y2="193.9" stroke="#E2E6EA" stroke-width="0.9"/>
+  <line x1="84.0" y1="122.6" x2="648.0" y2="122.6" stroke="#E2E6EA" stroke-width="0.9"/>
+  <rect x="84.0" y="56.0" width="564.0" height="352.0" fill="none" stroke="#000000" stroke-width="1.4"/>
+  <line x1="159.7" y1="408.0" x2="159.7" y2="402.0" stroke="#000000" stroke-width="1.1"/>
+  <line x1="159.7" y1="56.0" x2="159.7" y2="62.0" stroke="#000000" stroke-width="1.1"/>
+  <text x="159.7" y="427.0" font-size="13.0" fill="#000000" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">0.5B </tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">世说新语</tspan></text>
+  <line x1="297.2" y1="408.0" x2="297.2" y2="402.0" stroke="#000000" stroke-width="1.1"/>
+  <line x1="297.2" y1="56.0" x2="297.2" y2="62.0" stroke="#000000" stroke-width="1.1"/>
+  <text x="297.2" y="427.0" font-size="13.0" fill="#000000" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">0.5B </tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">弱智吧</tspan></text>
+  <line x1="434.8" y1="408.0" x2="434.8" y2="402.0" stroke="#000000" stroke-width="1.1"/>
+  <line x1="434.8" y1="56.0" x2="434.8" y2="62.0" stroke="#000000" stroke-width="1.1"/>
+  <text x="434.8" y="427.0" font-size="13.0" fill="#000000" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">1.5B </tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">世说新语</tspan></text>
+  <line x1="572.3" y1="408.0" x2="572.3" y2="402.0" stroke="#000000" stroke-width="1.1"/>
+  <line x1="572.3" y1="56.0" x2="572.3" y2="62.0" stroke="#000000" stroke-width="1.1"/>
+  <text x="572.3" y="427.0" font-size="13.0" fill="#000000" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">1.5B </tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">弱智吧</tspan></text>
+  <line x1="84.0" y1="408.0" x2="90.0" y2="408.0" stroke="#000000" stroke-width="1.1"/>
+  <line x1="648.0" y1="408.0" x2="642.0" y2="408.0" stroke="#000000" stroke-width="1.1"/>
+  <text x="74.0" y="408.0" font-size="13.0" fill="#000000" text-anchor="end" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">0</tspan></text>
+  <line x1="84.0" y1="336.6" x2="90.0" y2="336.6" stroke="#000000" stroke-width="1.1"/>
+  <line x1="648.0" y1="336.6" x2="642.0" y2="336.6" stroke="#000000" stroke-width="1.1"/>
+  <text x="74.0" y="336.6" font-size="13.0" fill="#000000" text-anchor="end" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">15</tspan></text>
+  <line x1="84.0" y1="265.3" x2="90.0" y2="265.3" stroke="#000000" stroke-width="1.1"/>
+  <line x1="648.0" y1="265.3" x2="642.0" y2="265.3" stroke="#000000" stroke-width="1.1"/>
+  <text x="74.0" y="265.3" font-size="13.0" fill="#000000" text-anchor="end" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">30</tspan></text>
+  <line x1="84.0" y1="193.9" x2="90.0" y2="193.9" stroke="#000000" stroke-width="1.1"/>
+  <line x1="648.0" y1="193.9" x2="642.0" y2="193.9" stroke="#000000" stroke-width="1.1"/>
+  <text x="74.0" y="193.9" font-size="13.0" fill="#000000" text-anchor="end" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">45</tspan></text>
+  <line x1="84.0" y1="122.6" x2="90.0" y2="122.6" stroke="#000000" stroke-width="1.1"/>
+  <line x1="648.0" y1="122.6" x2="642.0" y2="122.6" stroke="#000000" stroke-width="1.1"/>
+  <text x="74.0" y="122.6" font-size="13.0" fill="#000000" text-anchor="end" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">60</tspan></text>
+  <line x1="84.0" y1="51.2" x2="90.0" y2="51.2" stroke="#000000" stroke-width="1.1"/>
+  <line x1="648.0" y1="51.2" x2="642.0" y2="51.2" stroke="#000000" stroke-width="1.1"/>
+  <text x="74.0" y="51.2" font-size="13.0" fill="#000000" text-anchor="end" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">75</tspan></text>
+  <rect x="112.9" y="165.8" width="44.8" height="242.2" fill="#B1C1D0" stroke="#000000" stroke-width="1.0"/>
+  <rect x="161.7" y="137.3" width="44.8" height="270.7" fill="#0072B2" stroke="#000000" stroke-width="1.0"/>
+  <text x="135.3" y="155.8" font-size="11.8" fill="#000000" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">50.9%</tspan></text>
+  <text x="184.0" y="127.3" font-size="11.8" fill="#0072B2" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">56.9%</tspan></text>
+  <text x="159.7" y="109.3" font-size="11.2" fill="#1F4E79" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">(+6.0 pp)</tspan></text>
+  <rect x="250.4" y="279.2" width="44.8" height="128.8" fill="#B1C1D0" stroke="#000000" stroke-width="1.0"/>
+  <rect x="299.2" y="229.0" width="44.8" height="179.0" fill="#0072B2" stroke="#000000" stroke-width="1.0"/>
+  <text x="272.8" y="269.2" font-size="11.8" fill="#000000" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">27.1%</tspan></text>
+  <text x="321.6" y="219.0" font-size="11.8" fill="#0072B2" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">37.6%</tspan></text>
+  <text x="297.2" y="201.0" font-size="11.2" fill="#1F4E79" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">(+10.6 pp)</tspan></text>
+  <rect x="388.0" y="159.6" width="44.8" height="248.4" fill="#B1C1D0" stroke="#000000" stroke-width="1.0"/>
+  <rect x="436.8" y="123.0" width="44.8" height="285.0" fill="#0072B2" stroke="#000000" stroke-width="1.0"/>
+  <text x="410.4" y="149.6" font-size="11.8" fill="#000000" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">52.2%</tspan></text>
+  <text x="459.2" y="113.0" font-size="11.8" fill="#0072B2" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">59.9%</tspan></text>
+  <text x="434.8" y="95.0" font-size="11.2" fill="#1F4E79" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">(+7.7 pp)</tspan></text>
+  <rect x="525.6" y="229.8" width="44.8" height="178.2" fill="#B1C1D0" stroke="#000000" stroke-width="1.0"/>
+  <rect x="574.3" y="210.8" width="44.8" height="197.2" fill="#0072B2" stroke="#000000" stroke-width="1.0"/>
+  <text x="548.0" y="219.8" font-size="11.8" fill="#000000" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">37.5%</tspan></text>
+  <text x="596.7" y="200.8" font-size="11.8" fill="#0072B2" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">41.5%</tspan></text>
+  <text x="572.3" y="182.8" font-size="11.2" fill="#1F4E79" text-anchor="middle" dominant-baseline="central"><tspan font-family="'Times New Roman', Times, serif">(+4.0 pp)</tspan></text>
+  <rect x="468.0" y="68.0" width="168.0" height="56.0" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+  <rect x="478.0" y="79.0" width="16" height="11" fill="#B1C1D0" stroke="#000000" stroke-width="0.9"/>
+  <text x="502.0" y="85.0" font-size="11.5" fill="#000000" text-anchor="start" dominant-baseline="central"><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">微调前原底座</tspan><tspan font-family="'Times New Roman', Times, serif"> (Base)</tspan></text>
+  <rect x="478.0" y="102.0" width="16" height="11" fill="#0072B2" stroke="#000000" stroke-width="0.9"/>
+  <text x="502.0" y="108.0" font-size="11.5" fill="#000000" text-anchor="start" dominant-baseline="central"><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">微调后适配器</tspan><tspan font-family="'Times New Roman', Times, serif"> (LoRA)</tspan></text>
+  <text x="24.0" y="232.0" font-size="14.0" fill="#000000" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 24.0 232.0)"><tspan font-family="'Times New Roman', Times, serif">15 </tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">题盲测字级</tspan><tspan font-family="'Times New Roman', Times, serif"> F1</tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">（</tspan><tspan font-family="'Times New Roman', Times, serif">%</tspan><tspan font-family="'SimSun', 'Songti SC', 'NSimSun', serif">，越高越贴近参考）</tspan></text>
+</svg>

@@ -1,0 +1,12 @@
+# Exact dependency lock tested across local orchestration and Moark Metax C550 containers (2026-12-27)
+# Local client dependencies (required only for Moark SSH/SFTP):
+requests==2.32.3
+paramiko==3.5.1
+
+# Cloud GPU container fine-tuning dependencies (installed inside maca-pytorch:3.10.2.2-torch2.10-py312):
+# transformers==5.24.1
+# peft==0.22.0
+# modelscope==1.40.3
+# safetensors>=0.4.5
+# accelerate>=1.0.0
+# sentencepiece>=0.2.0
