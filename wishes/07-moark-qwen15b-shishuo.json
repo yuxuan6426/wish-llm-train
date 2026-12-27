@@ -1,0 +1,19 @@
+{
+  "run_id": "07-moark-qwen15b-shishuo",
+  "tier": "moark",
+  "corpus": "shishuo",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "goal": "模力方舟沐曦 C550 独立隔离容器：用《世说新语》文白语料 LoRA 微调 Qwen2.5-1.5B-Instruct 并执行微调前后同题盲测",
+  "zone": "metax",
+  "gpu_model_id": 25,
+  "vram": 16,
+  "max_rate": 2.5,
+  "epochs": 3,
+  "batch_size": 4,
+  "grad_accum": 4,
+  "lr": 0.0002,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "max_len": 512,
+  "timeout_sec": 2400
+}

@@ -1,0 +1,102 @@
+{
+  "modelscope": {
+    "available": true,
+    "free_hardware": [
+      "platform/2v-cpu-8g-mem"
+    ],
+    "free_gpu": [],
+    "owned_xgpu_count": 0,
+    "tier": "tier1_free_cpu"
+  },
+  "inkstone": {
+    "available": true,
+    "cloud_disk": {
+      "total_quota": "30 GB",
+      "free_quota": "28.14 GB"
+    },
+    "resources": [
+      {
+        "id": 15,
+        "config_name": "NvidiaA100-1-80G",
+        "calc_point_per_hour": 60,
+        "arch_name": "amd64",
+        "images": [
+          [
+            15,
+            "cuda 12.8 / pytorch 2.7.1 / python 3.11"
+          ]
+        ]
+      },
+      {
+        "id": 12,
+        "config_name": "Ascend910B-1-64G",
+        "calc_point_per_hour": 53,
+        "arch_name": "arm64",
+        "images": [
+          [
+            12,
+            "cann 8.3rc2 / pytorch 2.8.0 / torch_npu 2.8.0 / python 3.11 arm64 "
+          ]
+        ]
+      },
+      {
+        "id": 11,
+        "config_name": "CPU-4C-16G",
+        "calc_point_per_hour": 23,
+        "arch_name": "amd64,arm64",
+        "images": [
+          [
+            13,
+            "pytorch 2.7.0 / python 3.10"
+          ]
+        ]
+      }
+    ],
+    "tier": "tier2_batch_pretrain"
+  },
+  "moark": {
+    "available": true,
+    "metax_c550_specs": [
+      {
+        "zone": "metax",
+        "gpu_model": "曦云 C550",
+        "gpu_model_id": 25,
+        "max_gpu_per_node": 32,
+        "gpu_vram": 16,
+        "hour_price": 2.5,
+        "cpu_model": false,
+        "cpu_hour_price": 0.5,
+        "virtual_gpu": true
+      },
+      {
+        "zone": "metax",
+        "gpu_model": "曦云 C550",
+        "gpu_model_id": 25,
+        "max_gpu_per_node": 8,
+        "gpu_vram": 64,
+        "hour_price": 6.0,
+        "cpu_model": false,
+        "cpu_hour_price": 0.5,
+        "virtual_gpu": false
+      },
+      {
+        "zone": "metax",
+        "gpu_model": "曦云 C550",
+        "gpu_model_id": 25,
+        "max_gpu_per_node": 16,
+        "gpu_vram": 32,
+        "hour_price": 3.5,
+        "cpu_model": false,
+        "cpu_hour_price": 0.5,
+        "virtual_gpu": true
+      }
+    ],
+    "active_instances_summary": "instances 0",
+    "tier": "tier3_gpu_lora_sft"
+  },
+  "recommended_ladder": [
+    "Tier 1 (0 CNY): ModelScope free CPU Studio -> deterministic pure-Python char LM",
+    "Tier 2 (Compute Points): InkStone batch job -> PyTorch ~1M MiniGPT from-scratch pretraining",
+    "Tier 3 (Metax Voucher): Moark Metax C550 16GB (ms-swift image) -> isolated Qwen2.5 LoRA SFT + blind eval"
+  ]
+}

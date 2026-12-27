@@ -1,0 +1,22 @@
+{
+  "run_id": "03-ink-shishuo",
+  "tier": "inkstone",
+  "corpus": "shishuo",
+  "goal": "书生·端砚隔离批处理任务：单线程消除 OpenMP 抖动后，从零预训练约 135K 参数中文 MiniGPT 学习《世说新语》魏晋文风",
+  "steps": 240,
+  "batch_size": 16,
+  "block_size": 32,
+  "d_model": 64,
+  "n_head": 4,
+  "n_layer": 2,
+  "max_vocab": 512,
+  "lr": 0.004,
+  "eval_every": 24,
+  "eval_iters": 4,
+  "expect_duration_sec": 600,
+  "wait_timeout_sec": 900,
+  "resource_candidates": [
+    [12, 12, "Ascend910B-1-64G"],
+    [11, 13, "CPU-4C-16G"]
+  ]
+}

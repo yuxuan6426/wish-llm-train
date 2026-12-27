@@ -1,0 +1,16 @@
+# Raw downloads, processed splits (regenerable via prepare_datasets.py), local stages, runs & credentials
+data/
+stage/
+runs/
+*.pt
+*.pth
+*.safetensors
+*.tar.gz
+.env
+*.key
+*.pem
+*.dpapi
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

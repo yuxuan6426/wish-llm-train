@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "datasets": {
+    "shishuo": {
+      "name": "shishuo",
+      "source_repo": "NiuTrans/Classical-Modern",
+      "source_subpath": "双语数据/世说新语",
+      "license": "MIT",
+      "commit": "4e746ea9fa99c3c0d7051c45397330bef7b0962d",
+      "chapters": 36,
+      "raw_unique_pairs": 3923,
+      "avg_classical_chars": 19.15,
+      "avg_modern_chars": 31.41,
+      "pretrain_train_lines": 3531,
+      "pretrain_val_lines": 392,
+      "sft_train": 1600,
+      "sft_val": 150,
+      "sft_test": 15,
+      "ms_cpu_payload_bytes": 125400,
+      "zero_overlap_verified": true,
+      "files_sha256": {
+        "pretrain_train.txt": "bd3dc2d788a2a40ba5bcbe7cc4f5d3bc68edc4819310c487bada2190a8ba89ac",
+        "pretrain_val.txt": "b01bd4896c55301e455cd2a0d07e4463c8ec198cea3fe27811a78c9059305c3f",
+        "sft_train.jsonl": "be7053d74a4f1d8adaf3b40bd1e183f1023359ad15bb43ad2228f771003d46cf",
+        "sft_val.jsonl": "656fc2c29b320b4f8cd520b19c294b13f577cde8e54a14766bedc880be3c9196",
+        "sft_test.jsonl": "76ffb1a2d0e5b0c251681663bac11458f68b4dfee9081d86e623554c0db0c1c7",
+        "ms_cpu_payload.json": "93a528cc5602e631e70600e8f22511dc7738d437c15b11e4670da4c3fd6a3c61"
+      }
+    },
+    "ruozhiba": {
+      "name": "ruozhiba",
+      "source_repo": "FunnySaltyFish/Better-Ruozhiba",
+      "source_subpath": "ruozhiba_qa.json",
+      "license": "Apache-2.0",
+      "commit": "1a9e0d35bc95b32fd432563f3c62a44f486de3a4",
+      "raw_unique_pairs": 1475,
+      "avg_q_chars": 25.39,
+      "avg_a_chars": 84.17,
+      "pretrain_train_lines": 1328,
+      "pretrain_val_lines": 147,
+      "sft_train": 1310,
+      "sft_val": 150,
+      "sft_test": 15,
+      "ms_cpu_payload_bytes": 455512,
+      "zero_overlap_verified": true,
+      "files_sha256": {
+        "pretrain_train.txt": "fadcd822bdfc5d4f9a1b72d7822bdbdc470b02942f56182e3fb4d2f1347f7fc4",
+        "pretrain_val.txt": "effbc1b177ef97921dfedea3bafac19bea7bc38bda26d5a622d603661866af4c",
+        "sft_train.jsonl": "9b708912f37e70ba78f3ded4f4cacc6dc5a0ba0c5aadbcb54570288ead7b0d42",
+        "sft_val.jsonl": "200f668b48b64eecfd93bafe63604c1ffd043bef2c2cfe600497cc953004ff15",
+        "sft_test.jsonl": "ec34c32bc11d4b31d507127c9b74de34fd5840e267883a555da93bd79c849547",
+        "ms_cpu_payload.json": "929c6056cc34d3fead1187ef09c4f4f130974491d9e7a34707e2b6b0898abeb9"
+      }
+    }
+  }
+}

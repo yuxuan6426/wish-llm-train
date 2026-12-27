@@ -1,0 +1,6 @@
+{
+  "run_id": "01-ms-shishuo",
+  "tier": "modelscope",
+  "corpus": "shishuo",
+  "goal": "魔搭免费 CPU 创空间零依赖训练《世说新语》字符级插值 Trigram 语言模型并验证云端与本机比特级一致"
+}
