@@ -69,3 +69,15 @@ All three portable skills live inside [skills/](skills/) and are also published 
 ## License
 
 Code and skills are released under the [MIT License](LICENSE). Upstream corpora retain their original MIT and Apache-2.0 licenses.
+
+## Acknowledgements
+
+This project and all six open trained weights were made possible by the following compute platforms, hardware partners, and open-source communities:
+
+- **Compute Platforms & GPU Vouchers**  
+  Thanks to **[Intern Discovery (书生·端砚)](https://intern-ai.org.cn/)** for monthly free compute points and batch job infrastructure; **[Moark (模力方舟 / Gitee AI)](https://ai.gitee.com/)** for on-demand GPU container hosting—with special thanks to **[MetaX (沐曦)](https://www.metax-tech.com/)** for providing the MetaX C550 GPU vouchers; and **[ModelScope (魔搭社区)](https://www.modelscope.cn/)** for free CPU Studio compute and public model hosting.
+- **Upstream Base Models & Toolchains**  
+  Thanks to **[Qwen2.5](https://github.com/QwenLM/Qwen2.5)** (`0.5B` / `1.5B` Instruct), **[PyTorch](https://pytorch.org/)**, **[Hugging Face Transformers](https://github.com/huggingface/transformers)**, **[PEFT](https://github.com/huggingface/peft)**, **[Accelerate](https://github.com/huggingface/accelerate)**, **[Safetensors](https://github.com/huggingface/safetensors)**, **[ModelScope](https://github.com/modelscope/modelscope)**, **[Paramiko](https://github.com/paramiko/paramiko)**, **[Requests](https://github.com/psf/requests)**, and the official `discovery-ctl` client.
+- **Upstream Open Datasets**  
+  Thanks to **[NiuTrans/Classical-Modern](https://github.com/NiuTrans/Classical-Modern)** (*Shishuo Xinyu* classical-modern Chinese parallel corpus, MIT) and **[FunnySaltyFish/Better-Ruozhiba](https://github.com/FunnySaltyFish/Better-Ruozhiba)** (curated Chinese QA dataset, Apache-2.0).
+

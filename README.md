@@ -69,3 +69,15 @@ python scripts/wish_probe.py
 ## 许可协议
 
 代码与技能脚本基于 [MIT License](LICENSE) 开源；两份语料分别沿用原仓 MIT 与 Apache-2.0 协议。
+
+## 致谢
+
+本项目能够以极低成本跑通全链路实测并公开全部实训权重，特别感谢以下算力平台、硬件与上游开源社区的支持：
+
+- **算力平台与优惠券支持**  
+  感谢 **[书生·端砚（Intern Discovery）](https://intern-ai.org.cn/)** 提供每月刷新的免费算力点与批作业环境；感谢 **[模力方舟（Moark / Gitee AI）](https://ai.gitee.com/)** 提供按需 GPU 容器平台，并特别致谢 **[沐曦（MetaX）](https://www.metax-tech.com/)** 提供的沐曦 C550 GPU 代金券支持；感谢 **[魔搭社区（ModelScope）](https://www.modelscope.cn/)** 提供免费 CPU 创空间算力与公开模型托管服务。
+- **上游开源基座与工具链**  
+  感谢通义千问 **[Qwen2.5](https://github.com/QwenLM/Qwen2.5)**（`0.5B` / `1.5B` Instruct）、**[PyTorch](https://pytorch.org/)**、**[Hugging Face Transformers](https://github.com/huggingface/transformers)**、**[PEFT](https://github.com/huggingface/peft)**、**[Accelerate](https://github.com/huggingface/accelerate)**、**[Safetensors](https://github.com/huggingface/safetensors)**、**[ModelScope](https://github.com/modelscope/modelscope)**、**[Paramiko](https://github.com/paramiko/paramiko)**、**[Requests](https://github.com/psf/requests)** 及端砚官方 `discovery-ctl` 客户端。
+- **上游开源中文语料**  
+  感谢 **[NiuTrans/Classical-Modern](https://github.com/NiuTrans/Classical-Modern)**（《世说新语》古文-白话平行语料，MIT）与 **[FunnySaltyFish/Better-Ruozhiba](https://github.com/FunnySaltyFish/Better-Ruozhiba)**（人工审核弱智吧问答集，Apache-2.0）。
+
