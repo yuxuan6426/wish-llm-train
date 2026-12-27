@@ -29,10 +29,7 @@ def resolve_cli() -> Path:
     cands = []
     if os.getenv("DISCOVERY_CTL_PATH"):
         cands.append(Path(os.environ["DISCOVERY_CTL_PATH"]))
-    cands.extend([
-        here / "bin" / ("discovery-ctl.exe" if sys.platform == "win32" else "discovery-ctl"),
-        Path("D:/SkillWorkspaces/inkstone-compute/bin/discovery-ctl.exe"),
-    ])
+    cands.append(here / "bin" / ("discovery-ctl.exe" if sys.platform == "win32" else "discovery-ctl"))
     found = shutil.which("discovery-ctl")
     if found:
         cands.append(Path(found))

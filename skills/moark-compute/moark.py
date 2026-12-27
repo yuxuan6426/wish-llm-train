@@ -18,9 +18,9 @@ import sys
 import time
 from pathlib import Path
 
-for _dep in (os.environ.get("MOARK_DEPS"), "D:/SkillWorkspaces/moark-compute/deps"):
-    if _dep and Path(_dep).is_dir() and _dep not in sys.path:
-        sys.path.append(_dep)
+_dep = os.environ.get("MOARK_DEPS")
+if _dep and Path(_dep).is_dir() and _dep not in sys.path:
+    sys.path.append(_dep)
 
 import requests
 
