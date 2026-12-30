@@ -39,7 +39,7 @@ python scripts/wish_probe.py
 
 ## Standalone Compute Skill Repositories
 
-All three portable skills live inside [skills/](skills/) and are also published as independent MIT repositories:
+All three portable skills live inside [skills/](skills/) and are also published as independent MIT repositories (`inkstone-compute` and `moark-compute` are also featured as packaged cloud-GPU cells in **[ShengSheng · Eve of RSI (ASC 2.0)](https://github.com/yuxuan6426/eve-of-rsi)** [`workspace-showcase`](https://github.com/yuxuan6426/eve-of-rsi/blob/workspace-showcase/README.en.md)):
 
 - **modelscope-compute** · Free CPU Studio · [Repository](https://github.com/yuxuan6426/modelscope-compute) · [Product Page](https://yuxuan6426.github.io/modelscope-compute/?lang=en)  
   Pure Python standard-library automation for private `2vCPU/8GB` ModelScope CPU Studios with automatic stop cleanup.

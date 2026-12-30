@@ -39,7 +39,7 @@ python scripts/wish_probe.py
 
 ## 三端算力 Skill 与独立仓库
 
-三套可移植技能同时内置在本仓 [skills/](skills/) 目录，并拆分为各自独立的 MIT 开源仓库，可按需单独安装：
+三套可移植技能同时内置在本仓 [skills/](skills/) 目录，并拆分为各自独立的 MIT 开源仓库（其中 `inkstone-compute` 与 `moark-compute` 已收录为 **[生生 · Eve of RSI (ASC 2.0)](https://github.com/yuxuan6426/eve-of-rsi)** [`workspace-showcase`](https://github.com/yuxuan6426/eve-of-rsi/tree/workspace-showcase) 16 细胞参考工作区的跨云算力示范细胞）：
 
 - **modelscope-compute** · 魔搭免费 CPU 创空间 · [独立仓库](https://github.com/yuxuan6426/modelscope-compute) · [产品页](https://yuxuan6426.github.io/modelscope-compute/)  
   纯 Python 标准库无浏览器调度私有 `2vCPU/8GB` 创空间，0 元跑通 Trigram LM 闭环后自动停机。
