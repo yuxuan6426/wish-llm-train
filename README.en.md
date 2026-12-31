@@ -27,12 +27,14 @@
 
 ## Why Use It? Four Concrete Benefits
 
-| The Pain You Hit Today | How `wish-llm-train` Solves It | What You Gain Immediately |
-| :--- | :--- | :--- |
-| **1. Three clouds mean three incompatible consoles** | `wish_probe.py` & `wish_run.py` orchestrate three portable skills behind one uniform interface | **Single-prompt cross-cloud runs**: compare ModelScope, InkStone, and Moark under identical splits |
-| **2. Shared boxes contaminate VRAM and caches** | Launches a clean isolated job/container per `(platform, model, corpus)` with pinned zero-overlap splits | **8 strictly isolated verified runs**: reproducible metrics with exact local parity |
-| **3. Overfitting or forgotten GPUs drain vouchers** | Rolls LoRA back to lowest validation loss before blind eval; auto-stops/deletes confirming `instances: 0` | **4 LoRAs + 2 MiniGPTs for ~1.42 CNY total**: zero leaked idle charges |
-| **4. Dead corpus URLs or missing trained weights** | Publishes all 6 weights (~197 MB) on GitHub Release & ModelScope Hub plus fork-mirrored datasets | **Instant local replay**: compare checkpoints offline with `scripts/try_weights.py` |
+- **1. Three clouds mean three incompatible consoles → Single-prompt cross-cloud runs**
+  `wish_probe.py` and `wish_run.py` orchestrate three portable skills behind one uniform interface to compare ModelScope, InkStone, and Moark under identical splits.
+- **2. Shared boxes contaminate VRAM and caches → 8 strictly isolated verified runs**
+  Launches a clean isolated job or container per `(platform, model, corpus)` with pinned zero-overlap splits and exact local parity checks.
+- **3. Overfitting or forgotten GPUs drain vouchers → 4 LoRAs + 2 MiniGPTs for ~1.42 CNY total**
+  Rolls LoRA back to lowest validation loss before blind eval, then auto-stops/deletes confirming `instances: 0` with zero leaked idle charges.
+- **4. Dead corpus URLs or missing trained weights → Instant local replay**
+  Publishes all 6 weights (~197 MB) on GitHub Release & ModelScope Hub plus fork-mirrored datasets so anyone can compare checkpoints offline via `scripts/try_weights.py`.
 
 ## AI-Native One-Click Entry (Paste into Any Coding Agent)
 
@@ -75,12 +77,14 @@ Set up and probe wish-llm-train (three-cloud isolated small-LLM training & LoRA 
 
 ## Companion Skills & ASC 2.0 Ecosystem
 
-| Skill / Ecosystem | Role | Links |
-| :--- | :--- | :--- |
-| **`modelscope-compute`** | Free `2vCPU/8GB` CPU Studio, pure Python stdlib with auto-stop | [Repo](https://github.com/yuxuan6426/modelscope-compute) · [Site](https://yuxuan6426.github.io/modelscope-compute/?lang=en) |
-| **`inkstone-compute`** | Intern Discovery batch wrapper with `OMP_NUM_THREADS=1` protection | [Repo](https://github.com/yuxuan6426/inkstone-compute) · [Site](https://yuxuan6426.github.io/inkstone-compute/?lang=en) |
-| **`moark-compute`** | On-demand MetaX C550 GPU CLI over encrypted SSH/SFTP (`instances: 0`) | [Repo](https://github.com/yuxuan6426/moark-compute) · [Site](https://yuxuan6426.github.io/moark-compute/?lang=en) |
-| **ShengSheng · Eve of RSI** | `inkstone-compute` & `moark-compute` packaged in the v2.2 16-cell showcase | [eve-of-rsi](https://github.com/yuxuan6426/eve-of-rsi) · [workspace-showcase](https://github.com/yuxuan6426/eve-of-rsi/blob/workspace-showcase/README.en.md) |
+- **`modelscope-compute`** — Free `2vCPU/8GB` CPU Studio, pure Python stdlib with auto-stop.
+  Links: [Repo](https://github.com/yuxuan6426/modelscope-compute) · [Site](https://yuxuan6426.github.io/modelscope-compute/?lang=en)
+- **`inkstone-compute`** — Intern Discovery batch wrapper with `OMP_NUM_THREADS=1` protection.
+  Links: [Repo](https://github.com/yuxuan6426/inkstone-compute) · [Site](https://yuxuan6426.github.io/inkstone-compute/?lang=en)
+- **`moark-compute`** — On-demand MetaX C550 GPU CLI over encrypted SSH/SFTP (`instances: 0`).
+  Links: [Repo](https://github.com/yuxuan6426/moark-compute) · [Site](https://yuxuan6426.github.io/moark-compute/?lang=en)
+- **ShengSheng · Eve of RSI** — `inkstone-compute` & `moark-compute` packaged in the v2.2 16-cell showcase.
+  Links: [eve-of-rsi](https://github.com/yuxuan6426/eve-of-rsi) · [workspace-showcase](https://github.com/yuxuan6426/eve-of-rsi/blob/workspace-showcase/README.en.md)
 
 ## 3-Minute Quickstart
 

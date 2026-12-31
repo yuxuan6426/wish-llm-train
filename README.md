@@ -27,12 +27,14 @@
 
 ## 为什么要用它？你能直接获得的 4 个好处
 
-| 你正在被折磨的问题 | `wish-llm-train` 怎么解决 | 用了之后带来的实际好处 |
-| :--- | :--- | :--- |
-| **1. 三家云平台控制台各玩各的，切平台重学一遍** | 统一 `wish_probe.py` / `wish_run.py` 编排三套可移植技能，底层细节全由子技能吸收 | **一句话跨三云实训**：同一套语料切分与盲测协议直接横向对比三平台结果 |
-| **2. 同一台机器连续跑实验，显存/缓存互相污染** | 为每组「平台 × 模型 × 语料」拉起独立作业或容器，固定随机种子零重叠切分 | **8 次实验 100% 严格隔离**：数据真实可复现，云端与本机误差可量化核验 |
-| **3. 训完过拟合或半夜忘关 GPU 把券烧光** | LoRA 内存保留最低验证集 Loss 权重再盲测；回收后自动停空间/删容器并核验 `instances: 0` | **约 1.42 元代金券拿下 4 份 LoRA + 2 份 MiniGPT**：绝不留空转实例 |
-| **4. 上游语料断链或拿不到实测权重验证** | 全部 6 份权重（~197 MB）开源在 GitHub Release 与魔搭公开仓，语料自带个人 Fork 回退 | **国内直连免代理复现**：随时用 `scripts/try_weights.py` 本地直接对比效果 |
+- **1. 三家云平台控制台各玩各的，切平台重学一遍 → 一句话跨三云实训**
+  统一 `wish_probe.py` / `wish_run.py` 编排三套可移植技能，底层细节由子技能吸收，用同一套语料切分与盲测协议直接横向对比三平台结果。
+- **2. 同一台机器连续跑实验，显存/缓存互相污染 → 8 次实验 100% 严格隔离**
+  为每组「平台 × 模型 × 语料」拉起独立作业或容器，固定随机种子零重叠切分，数据真实可复现且云端与本机误差可量化核验。
+- **3. 训完过拟合或半夜忘关 GPU 把券烧光 → 约 1.42 元代金券拿下 4 份 LoRA + 2 份 MiniGPT**
+  LoRA 内存保留最低验证集 Loss 权重再盲测；回收后自动停空间/删容器并核验 `instances: 0`，不留空转实例。
+- **4. 上游语料断链或拿不到实测权重验证 → 国内直连免代理复现**
+  全部 6 份权重（~197 MB）开源在 GitHub Release 与魔搭公开仓，语料自带个人 Fork 回退，随时用 `scripts/try_weights.py` 本地直接对比效果。
 
 ## AI-Native 一键接入（复制给任意 Coding Agent）
 
@@ -75,12 +77,14 @@
 
 ## 三端算力独立仓库与 ASC 2.0 生态
 
-| 子技能 / 生态 | 平台与亮点 | 仓库与产品页 |
-| :--- | :--- | :--- |
-| **`modelscope-compute`** | 魔搭免费 `2vCPU/8GB` 创空间，纯 Python 标准库零依赖自动停机 | [仓库](https://github.com/yuxuan6426/modelscope-compute) · [产品页](https://yuxuan6426.github.io/modelscope-compute/) |
-| **`inkstone-compute`** | 书生·端砚批作业，`OMP_NUM_THREADS=1` 消除 192 核抖动，20.5s 训完 MiniGPT | [仓库](https://github.com/yuxuan6426/inkstone-compute) · [产品页](https://yuxuan6426.github.io/inkstone-compute/) |
-| **`moark-compute`** | 模力方舟默认沐曦 C550 16GB，加密 SSH/SFTP 与训完即毁 `instances: 0` | [仓库](https://github.com/yuxuan6426/moark-compute) · [产品页](https://yuxuan6426.github.io/moark-compute/) |
-| **生生 · Eve of RSI** | `inkstone-compute` 与 `moark-compute` 已收录于 ASC 2.0 v2.2 16 细胞参考工作区 | [eve-of-rsi](https://github.com/yuxuan6426/eve-of-rsi) · [workspace-showcase](https://github.com/yuxuan6426/eve-of-rsi/tree/workspace-showcase) |
+- **`modelscope-compute`** — 魔搭免费 `2vCPU/8GB` 创空间，纯 Python 标准库零依赖自动停机。
+  入口：[仓库](https://github.com/yuxuan6426/modelscope-compute) · [产品页](https://yuxuan6426.github.io/modelscope-compute/)
+- **`inkstone-compute`** — 书生·端砚批作业，`OMP_NUM_THREADS=1` 消除 192 核抖动，20.5s 训完 MiniGPT。
+  入口：[仓库](https://github.com/yuxuan6426/inkstone-compute) · [产品页](https://yuxuan6426.github.io/inkstone-compute/)
+- **`moark-compute`** — 模力方舟默认沐曦 C550 16GB，加密 SSH/SFTP 与训完即毁 `instances: 0`。
+  入口：[仓库](https://github.com/yuxuan6426/moark-compute) · [产品页](https://yuxuan6426.github.io/moark-compute/)
+- **生生 · Eve of RSI** — `inkstone-compute` 与 `moark-compute` 已收录于 ASC 2.0 v2.2 16 细胞参考工作区。
+  入口：[eve-of-rsi](https://github.com/yuxuan6426/eve-of-rsi) · [workspace-showcase](https://github.com/yuxuan6426/eve-of-rsi/tree/workspace-showcase)
 
 ## 3 分钟亲自上手
 
