@@ -49,6 +49,20 @@ html, body {
 .container {
   width: min(1160px, 92vw);
   margin: 0 auto;
+  min-width: 0;
+}
+
+.hero-grid > *,
+.fig-grid > *,
+.link-grid > *,
+.ack-grid > *,
+.blueprint-card,
+.tab-panel,
+.prompt-box,
+.link-card,
+.ack-card {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .topbar {

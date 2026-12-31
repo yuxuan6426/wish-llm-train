@@ -125,7 +125,7 @@
   const params = new URLSearchParams(window.location.search);
   let lang = params.get('lang') === 'en' ? 'en' : 'zh';
   let activeTab = "ms";
-  let theme = 'light';
+  let theme = params.get('theme') === 'dark' ? 'dark' : 'light';
 
   const root = document.documentElement;
   const langBtn = document.getElementById('lang-toggle');
@@ -204,5 +204,5 @@
   }
 
   applyLang(lang);
-  applyTheme('light');
+  applyTheme(theme);
 })();
