@@ -47,6 +47,10 @@
     "l5.d": "独立书生·端砚算力点批作业 Skill 与产品页",
     "l6.t": "moark-compute",
     "l6.d": "独立模力方舟沐曦 GPU 容器 Skill 与产品页",
+    "l7.t": "生生 · Eve of RSI (ASC 2.0 v2.2)",
+    "l7.d": "跨宿主零偏移、<500B 契约插拔组合与零三角拓扑门禁协议",
+    "l8.t": "ASC 2.0 v2.2 16 细胞生产参考工作区",
+    "l8.d": "收录 inkstone-compute 与 moark-compute 示范细胞及契约 DAG 门禁",
     "ack.title": "致谢",
     "ack.c1.tag": "01 // 算力平台与优惠券",
     "ack.c1.body": "感谢书生·端砚（Intern Discovery）提供月度免费算力点与批作业环境；感谢模力方舟（Moark）提供按需 GPU 容器平台，特别致谢沐曦（MetaX）提供的沐曦 C550 GPU 代金券支持；感谢魔搭社区（ModelScope）提供免费 CPU 创空间算力与公开模型托管。",
@@ -102,6 +106,10 @@
     "l5.d": "Standalone Intern Discovery batch skill & site",
     "l6.t": "moark-compute",
     "l6.d": "Standalone Moark GPU container skill & site",
+    "l7.t": "ShengSheng · Eve of RSI (ASC 2.0 v2.2)",
+    "l7.d": "Zero-drift skill cells with <500B contract cards & anti-triangle DAG gates",
+    "l8.t": "ASC 2.0 v2.2 16-Cell Reference Workspace",
+    "l8.d": "Features inkstone-compute & moark-compute cells with contract DAG gates",
     "ack.title": "Acknowledgements",
     "ack.c1.tag": "01 // COMPUTE & GPU VOUCHERS",
     "ack.c1.body": "Thanks to Intern Discovery (书生·端砚) for monthly free compute points and batch jobs; Moark (模力方舟) for on-demand GPU containers—with special thanks to MetaX (沐曦) for providing the MetaX C550 GPU vouchers; and ModelScope (魔搭社区) for free CPU Studio compute and public weight hosting.",
@@ -150,6 +158,10 @@
       tabCmd.textContent = TAB_CMDS[activeTab];
     }
     if (langBtn) langBtn.textContent = lang === 'zh' ? 'EN' : '中文';
+    const eveLink = document.getElementById('eve-site-link');
+    if (eveLink) eveLink.href = lang === 'en' ? 'https://yuxuan6426.github.io/eve-of-rsi/?lang=en' : 'https://yuxuan6426.github.io/eve-of-rsi/';
+    const showLink = document.getElementById('eve-showcase-link');
+    if (showLink) showLink.href = lang === 'en' ? 'https://github.com/yuxuan6426/eve-of-rsi/blob/workspace-showcase/README.en.md' : 'https://github.com/yuxuan6426/eve-of-rsi/tree/workspace-showcase';
     syncDiagram();
   }
 
